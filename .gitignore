@@ -1,0 +1,12 @@
+.DS_Store
+__MACOSX/
+.env
+*.log
+*.pcap
+*cookies*
+*.pkl
+*.pyc
+__pycache__/
+*.zip
+*.docx
+*.pdf
